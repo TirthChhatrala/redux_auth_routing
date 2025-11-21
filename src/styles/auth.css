@@ -1,0 +1,50 @@
+.auth-card {
+    margin: 36px auto;
+    width: 420px;
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+  }
+  
+  .auth-card h2 {
+    margin: 0 0 14px 0;
+    font-size: 22px;
+  }
+  
+  .auth-card label {
+    display:block;
+    margin-top:12px;
+    font-size:13px;
+    color:#374151;
+  }
+  
+  .auth-card input {
+    width:100%;
+    padding:10px 12px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid #e6eef8;
+    background:#fbfdff;
+    outline:none;
+  }
+  
+  .auth-card .btn {
+    margin-top:18px;
+    width:100%;
+    padding:10px 12px;
+    border-radius:10px;
+  }
+  
+  .error {
+    margin-top:12px;
+    color: var(--danger);
+    font-weight:600;
+  }
+  
+  .muted {
+    margin-top:12px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  
